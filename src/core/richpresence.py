@@ -1,6 +1,6 @@
 import threading
 from pypresence import *
-from core.lastfm import *
+from core.listenbrainz import *
 from core.config import CLIENT_ID
 from pypresence.types import ActivityType, StatusDisplayType
 import time
